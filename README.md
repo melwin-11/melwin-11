@@ -1,16 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Melwin%20Robinson&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Software%20Developer%20%C2%B7%20AI%2FML%20Researcher&descColor=c9d1d9&descSize=18&descAlignY=62" alt="Melwin Robinson, Software Developer and AI/ML Researcher" />
+<img src="https://github.com/user-attachments/assets/a3a0a5ee-076b-45ad-9d41-fc930dd4fd89" alt="Melwin Robinson: Build it. Measure it. Publish it." width="100%" />
 
-<a href="https://github.com/melwin-robinson">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=640&height=36&lines=Building+full-stack+products;Training+and+deploying+ML+systems;Publishing+the+research+behind+the+work;Turning+hypotheses+into+shipped+software" alt="Typing animation" />
-</a>
+# Melwin Robinson
 
-<br />
+**Software developer and AI/ML researcher**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-melwin--robinson-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/melwin-robinson)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6179--6829-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6179-6829)
-[![Portfolio](https://img.shields.io/badge/Portfolio-melwinrobinson.xyz-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://melwinrobinson.xyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-melwin--robinson-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/melwin-robinson)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--6179--6829-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-6179-6829)
+[![Portfolio](https://img.shields.io/badge/Portfolio-melwinrobinson.xyz-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://melwinrobinson.xyz)
 
 </div>
 
@@ -41,68 +39,57 @@ I build full-stack products and applied machine learning systems, and I publish 
 
 ## Technical Stack
 
-<table>
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=dark">
-        <img alt="Languages" src="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Frontend &amp; Backend</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,express,fastapi,flask&perline=7&theme=dark">
-        <img alt="Frontend and Backend" src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,express,fastapi,flask&perline=7&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>AI &amp; ML</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=dark">
-        <img alt="AI and Machine Learning" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Databases</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4&theme=dark">
-        <img alt="Databases" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td align="right"><b>Cloud &amp; DevOps</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,prometheus,grafana,postman&perline=10&theme=dark">
-        <img alt="Cloud, DevOps and Tools" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,prometheus,grafana,postman&perline=10&theme=light">
-      </picture>
-    </td>
-  </tr>
-</table>
+**Languages**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Frontend and Backend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+**AI and Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**Cloud, DevOps and Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 <br />
 
 ## Selected Work
 
-Pinned repositories below are the best entry point to my code. For write-ups, demos, and the full project list, see the [portfolio](https://melwinrobinson.xyz). Published papers are indexed on [ORCID](https://orcid.org/0009-0001-6179-6829).
-
-<!--
-OPTIONAL: live GitHub stats. Replace USERNAME with your GitHub handle and uncomment.
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
-</div>
--->
+Pinned repositories are the best entry point to my code. For write-ups, demos, and the full project list, see the [portfolio](https://melwinrobinson.xyz). Published papers are indexed on [ORCID](https://orcid.org/0009-0001-6179-6829).
 
 <br />
 
@@ -123,7 +110,5 @@ OPTIONAL: live GitHub stats. Replace USERNAME with your GitHub handle and uncomm
 <div align="center">
 
 *Open to collaborations. Reach out on [LinkedIn](https://linkedin.com/in/melwin-robinson).*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer" alt="" />
 
 </div>

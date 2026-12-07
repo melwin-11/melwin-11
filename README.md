@@ -25,7 +25,7 @@ My published work is on [ORCID](https://orcid.org/0009-0001-6179-6829), and more
 
 ### Languages
 
-<img alt="Languages" src="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=dark" />
+<img alt="Languages" src="https://skillicons.dev/icons?i=c,java,py,js,ts,bash,swift&perline=7&theme=dark" />
 
 ### Frontend and Backend
 
@@ -37,9 +37,7 @@ My published work is on [ORCID](https://orcid.org/0009-0001-6179-6829), and more
 
 ### Agentic AI
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+<img alt="LangChain, LangGraph, LangSmith" src="https://github.com/user-attachments/assets/9b60413b-fb35-45fa-8626-9d2a888bf19d" height="48" />
 
 ### Databases
 

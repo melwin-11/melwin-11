@@ -10,7 +10,7 @@
 &nbsp;
 <a href="https://orcid.org/0009-0001-6179-6829"><img src="https://github.com/user-attachments/assets/49545aec-7fed-422a-b8bc-4694b74dfb60" alt="ORCID" height="48" /></a>
 &nbsp;
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" /></a>
+<a href="mailto:melwin.11.robinson@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" /></a>
 
 </div>
 
@@ -34,6 +34,12 @@ My published work is on [ORCID](https://orcid.org/0009-0001-6179-6829), and more
 ### AI and Machine Learning
 
 <img alt="AI and Machine Learning" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=dark" />
+
+### Agentic AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Databases
 

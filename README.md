@@ -8,7 +8,7 @@
 
 <a href="https://linkedin.com/in/melwin-robinson"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="48" /></a>
 &nbsp;
-<a href="https://orcid.org/0009-0001-6179-6829"><img src="assets/orcid.png" alt="ORCID" height="48" /></a>
+<a href="https://orcid.org/0009-0001-6179-6829"><img src="https://github.com/user-attachments/assets/49545aec-7fed-422a-b8bc-4694b74dfb60" alt="ORCID" height="48" /></a>
 &nbsp;
 <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="48" /></a>
 
@@ -25,35 +25,20 @@ My published work is on [ORCID](https://orcid.org/0009-0001-6179-6829), and more
 
 ### Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=dark">
-  <img alt="Languages" src="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=light">
-</picture>
+<img alt="Languages" src="https://skillicons.dev/icons?i=c,java,py,js,ts,bash&perline=6&theme=dark" />
 
 ### Frontend and Backend
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,express,fastapi,flask&perline=7&theme=dark">
-  <img alt="Frontend and Backend" src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,express,fastapi,flask&perline=7&theme=light">
-</picture>
+<img alt="Frontend and Backend" src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,express,fastapi,flask&perline=7&theme=dark" />
 
 ### AI and Machine Learning
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=dark">
-  <img alt="AI and Machine Learning" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=light">
-</picture>
+<img alt="AI and Machine Learning" src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4&theme=dark" />
 
 ### Databases
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4&theme=dark">
-  <img alt="Databases" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4&theme=light">
-</picture>
+<img alt="Databases" src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,supabase&perline=4&theme=dark" />
 
 ### Cloud, DevOps and Tools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,prometheus,grafana,postman&perline=10&theme=dark">
-  <img alt="Cloud, DevOps and Tools" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,prometheus,grafana,postman&perline=10&theme=light">
-</picture>
+<img alt="Cloud, DevOps and Tools" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,azure,vercel,prometheus,grafana,postman&perline=10&theme=dark" />
